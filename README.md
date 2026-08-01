@@ -1,4 +1,4 @@
-# 🌌 Weardrobe — Style Guided by Color Theory
+# Weardrobe — Style Guided by Color Theory
 
 Weardrobe is an advanced digital wardrobe assistant and fashion analysis platform designed to help users unlock the power of color psychology and color theory. By offering intuitive styling tools, a color undertone quiz, and dynamic harmony analyzers, Weardrobe helps users curate outfits that visually complement their unique profile.
 
