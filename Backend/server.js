@@ -15,7 +15,6 @@ app.use(express.json({ extended: false }));
 // Define Routes
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/outfits', require('./routes/outfits'));
-
 // Root Route
 app.get('/', (req, res) => {
   res.send('Weardrobe API Running');
