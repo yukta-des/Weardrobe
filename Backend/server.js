@@ -9,7 +9,6 @@ connectDB();
 // Init Middleware
 app.use(cors());
 app.use(express.json({ extended: false }));
-
 // Define Routes
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/outfits', require('./routes/outfits'));
