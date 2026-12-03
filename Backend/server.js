@@ -6,7 +6,6 @@ require('dotenv').config();
 const app = express();
 // Connect Database
 connectDB();
-
 // Init Middleware
 app.use(cors());
 app.use(express.json({ extended: false }));
