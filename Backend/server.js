@@ -16,7 +16,6 @@ app.use('/api/outfits', require('./routes/outfits'));
 app.get('/', (req, res) => {
   res.send('Weardrobe API Running');
 });
-
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
